@@ -12,3 +12,4 @@ cd Lord-Spyk3-v7
   ```bash
 python Lord-Spyk3-v7.py
 ```
+# 🌠 Star History
